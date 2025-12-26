@@ -1,0 +1,63 @@
+.section-one{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.card__img{
+    width: 200px;
+    height: 200px;
+   
+}
+
+.card__btn{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    
+}
+.card__btn:hover{
+    background-color: gray;
+}
+.card{
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    border: 3px solid black;
+    padding: 10px;
+}
+.container{
+    text-align: center;
+    margin-top: 20px;
+}
+
+   
+
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center
+}
+.section-one,.container,.footer{
+    text-align: center;
+}
+.footer button{
+    background-color: yellow;
+    border: none;
+    padding: 8px 20px;
+    margin-top: 10px;
+}
+.footer table{
+    margin: auto;
+}
+.submit-btn{
+    width: 100%;
+    background-color: yellow;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
